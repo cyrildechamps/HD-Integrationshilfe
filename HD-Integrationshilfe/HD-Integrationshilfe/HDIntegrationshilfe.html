@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html>
+
+
+<script>
+function openTab(evt, tabName) {
+  // Declare all variables
+  var i, tabcontent, tablinks;
+
+  // Get all elements with class="tabcontent" and hide them
+  tabcontent = document.getElementsByClassName("tabcontent");
+  for (i = 0; i < tabcontent.length; i++) {
+    tabcontent[i].style.display = "none";
+  }
+
+  // Get all elements with class="tablinks" and remove the class "active"
+  tablinks = document.getElementsByClassName("tablinks");
+  for (i = 0; i < tablinks.length; i++) {
+    tablinks[i].className = tablinks[i].className.replace(" active", "");
+  }
+
+  // Show the current tab, and add an "active" class to the button that opened the tab
+  document.getElementById(tabName).style.display = "block";
+  evt.currentTarget.className += " active";
+}
+</script>
+
+
+<head>
+       <link rel="stylesheet" href="style.css" media="all">
+       <script src="MainJavascript.js" async></script>
+       <title>
+            Heidelberg Integrations Hilfe
+       </title>
+</head>
+
+
+
+<body style="background-color:powderblue;">
+        <p>            
+            <h3>Seite im Aufbau (letztes Update: 17. Februar 2026)</h3>
+	<br>
+	<a href=".\outdoor-heidelberg.html">English Version</a>.
+	<br>
+            <h1 style="color:red;" align="center">Das Projekt „Heidelberg Integrationshilfe“ </h1>
+	<br>
+            <h2 style="color:blue;"align="center"></h2>
+        </p>
+
+<br>
+
+
+<img  align="center"src=".\FotoHeidelberg.jpg" alt="" width="30%" height="30%">
+
+
+
+
+
+<br>
+<br>
+<div class="tab">
+  <button class="tablinks" onclick="openTab(event, 'Presentation')">Vorstellung</button>
+  <button class="tablinks" onclick="openTab(event, 'About me')">Über mich</button>
+  <button class="tablinks" onclick="openTab(event, 'Events')">Termine</button>
+  <button class="tablinks" onclick="openTab(event, 'Our Rules')">Unsere Regeln</button>
+  <button class="tablinks" onclick="openTab(event, 'Contact')">Kontakt</button>
+</div>
+
+
+
+
+
+
+
+
+<div id="Presentation" class="tabcontent" style="display:block">
+        <br>
+	<h2 style="color:blue;"> Vorstellung:</h2>
+	<h3>Einfach und freundlich</h3>
+        <p>Wir <b>wandern und radeln</b> an einigen Sonntagen für ein paar Stunden in der <b>Region Heidelberg</b>, essen und trinken zusammen, unterhalten uns und gehen zufrieden nach Hause.
+        <p>Wir sind eine <b>gemeinnützige</b> Gruppe und gehören zum Verein <b>Origen e.V. Heidelberg</b>.
+	<p>Du kannst ein- oder zweimal kostenlos an Veranstaltungen teilnehmen, um zu testen, ob es dir gefällt. Danach musst du Vereinsmitglied werden.
+           Der Mitgliedsbeitrag beträgt nur 15 EUR pro Jahr und kann jederzeit per kurzem Schreiben gekündigt werden (bis spätestens 30. September für das Folgejahr).
+        <p>Wichtig: als Organizator übernehmen wir mit den Events viel Arbeit und Verantwortung. Als Danke Schön, Bitte lese unsere Regeln, bestätige uns bei Deiner Anmeldung zu den Events, dass Du die Regeln 		gelesen hast und dass Du mit ihnen einverstanden bist.(Siehe details auf dem Abschnitt 'Kontakt').
+	<br>
+        <br>
+	<img  align="center"src=".\konigstuhl.jpg" alt="" width="30%" height="30%">
+	<br>
+        
+        <h3>Konzept</h3>
+	<p>Wir organisieren kurze Wander- und Radtouren (2–3 Stunden) an einigen Wochenenden. <b>Die Anmeldung erfolgt einfach per E-Mail</b>. Siehe dazu den Bereich „Kontakt“.
+        <p>Alle Erklärungen des Organisationsteams sind auf <b>Englisch</b>,
+        <p>aber in kleinen Gruppen kannst du <b>jede Sprache sprechen, die du möchtest</b>. <b>Ideal für Ausländer</b>, die sich <b>integrieren, Deutsch lernen
+        <p>und neue Freunde finden</b> möchten. Auch ideal für Deutsche mit Fremdsprachenkenntnissen. Wir haben Teilnehmer <b>jeden Alters</b>.
+	<br>
+        <br>
+	<img  align="center"src=".\Galery17.jpeg" alt="" width="30%" height="30%">
+        <br>
+        <br>
+</div>
+
+
+
+
+
+
+<div id="About me" class="tabcontent" style="display:none">
+	<h3 style="color:blue;">Über mich</h3>
+	<br>
+	<img  align="center"src=".\FotoCyril.png" alt="" width="30%" height="30%">
+        <br>
+
+	<p> Mein Name ist Cyril Dechamps. Ich bin dein Guide. Ich bin ein französisch-deutscher Ingenieur und arbeite für ein internationales Unternehmen.
+	<p> Ich bin 55 Jahre alt und organisiere seit meinem 20. Lebensjahr Veranstaltungen. Ich spreche <b>Englisch, Französisch, Deutsch, Spanisch und Japanisch</b>.
+	<p> Ich habe eine wunderbare Hündin namens Panda, die mich fast überall begleitet.
+        <p> Ich wandere und radle seit meinem ganzen Leben.
+	<p> In meiner Freizeit koche und male ich gerne, schaue Fußball, Rugby und Radsport im Fernsehen und mag 80er-Musik und Karaoke.
+	<p> Ich engagiere mich ehrenamtlich, bin gerne unter Menschen und liebe Projekte in freundlicher Atmosphäre.
+        <p> Also <b>melde dich gerne bei mir</b>.
+	<br>
+
+	<br>
+	<p><i>Panda !!!</i></p>
+	<img  align="center"src=".\Galery1.jpg" alt="" width="30%" height="30%">
+</div>
+
+
+
+<div id="Events" class="tabcontent" style="display:none">
+	<h3 style="color:blue;">Termine</h3>
+	<br>
+	<img  align="center"src=".\Galery19.jpeg" alt="" width="30%" height="30%">
+	<br>
+
+	<br>
+	<h2>Sonntag, 12. April 2026 um 10:30 Uhr</h2>
+	<h2>ABGESAGT: Wanderung zum Königstuhl</h2>
+	<p>Heidelberg – Molkenkur – Königstuhl-Panorama – Heidelberg Bismarckplatz
+	<p>Langsames Tempo → ca. 2,5 Stunden (nicht schwierig, aber die erste Stunde geht bergauf mit ca. 400 m Höhenunterschied)
+	<br>
+	<br>
+	<img  align="center"src=".\hiketoKonigstuhl.jpg" alt="" width="30%" height="30%">
+	<br>
+	<br>
+	<br>
+	<br>
+	<img  align="center"src=".\velo.jpg" alt="" width="30%" height="30%">
+	<h2>ABGESAGT: Sonntag, 10. Mai 2026 um 11:00 Uhr</h2>
+        <h2>Radtour: Eberbach → Heidelberg</h2>
+	<p>Eberbach – Hirschhorn – Neckargemünd – Heidelberg (ca. 35 km)
+	<p>Langsames Tempo → ca. 2,5 Stunden (flach)
+
+	<p>Jeder fährt selbstständig und auf eigene Gefahr zum Treffpunkt in Eberbach. Ich werde Ihnen aber eine passende Zugverbindung empfehlen. Fahrräder sind am Wochenende im Zug in der Region kostenlos. In 		Neckargemünd machen wir eine Pause und essen und trinken etwas.
+	<p>E-Bikes sind erlaubt, solange ihr im Gruppentempo fahrt.
+        <br>
+        <br>
+	<img  align="center"src=".\bicitour.jpg" alt="" width="30%" height="30%">
+	<br>
+        <br>
+        <br>
+        <br>
+	<h2>ABGESAGT: Demnächst…</h2>
+	<h2>Wanderung zum Heiligenberg und zur Thingstätte</h2>
+	<p>Heidelberg – Heiligenberg – Thingstätte – Philosophenweg – Heidelberg
+	<p>Langsames Tempo → ca. 2,5 Stunden (ca. 300 m Höhenunterschied)
+	<br>
+
+</div>
+
+
+
+
+
+
+<div id="Our Rules" class="tabcontent" style="display:none">
+	<br>
+	<h3 style="color:blue;">Unsere Regeln:</h3>
+        <br>
+
+	<p>Unsere Regeln:
+
+	<p>1. Die Sicherheit von jedem ist unsere höchste Prorität. Deswegen können Event kurzfristig (1-2 Tage vorher) abgesagt werden, wenn das Wetter oder die Konditionen es gefährlich oder unangenehm machen 		oder wenn zu wenig Teilnehmer sich registriert haben. In diesem Fall informieren wir alle angemeldeten Teilnehmer per email und schreiben es auf dieser Web Page. 
+
+	<p>2. Mit Ihrer Anmeldung oder Teilnahme erklären Sie sich mit unseren Regeln einverstanden. Wir behalten uns das Recht vor, Personen auszuschließen, die sich nicht daran halten oder gegen die Interessen 		der Gruppe handeln. Diese Regeln sind für Sie. Sie schützen Sie, Ihre Sicherheit, Ihre Gesundheit und Ihr Wohlbefinden. Sie dienen dazu, dass  alle Teilnehmer verantwortlich agieren. 
+
+	<p>3. Aus organisatorischen und sicherheits Gründen ist die Anzahl der Teilnehmer begrenzt: für Wanderungen sind es 18 Personen, für Fahrradtouren sind es 12 Personnen.Unser offizielle Sprache ist English oder Deutsch oder beide wenn nötig. Sie müssen die deutsche oder englische Sprache genug verstehen, dass Sie unsere Regeln und Erklärungen verstehen. 
+
+	<p>4.  Im Falle eines Unfalls oder einer schweren Verletzung wird umgehend den Notruf angerufen. Tragen Sie für alle anderen Fälle immer die Telefonnummer einer Vertrauensperson bei sich, die Ihnen 	helfen kann. Falls Sie selbstständig nach Hause kommen können, gehen Sie bitte zu Fuß zum nächsten Bus- oder Bahnhof und nutzen Sie die öffentlichen Verkehrsmittel. Dies tun Sie dann auf eigenes Risiko
+
+	<p>5.  Sie begeben sich auf eigenes Risiko zum Startpunkt. Nach dem Endpunkt geht es auch auf eigenes Risiko weiter. Wenn Sie die Gruppe verlassen, tun Sie dies auf eigenes Risiko, Sie müssen aber die 		verantwortliche Person vorher informieren.
+
+	<p>6. Nehmen Sie nicht teil, wenn Ihre Kondition oder Gesundheitszustand dies nicht zulässt oder wenn Sie krank oder ansteckend sind.
+
+	<p>7. Verhalten Sie sich stets umsichtig und gefährden Sie weder sich selbst noch andere.
+
+	<p>8. Tragen Sie stets angemessene Kleidung und Schuhe. Bringen Sie gegebenenfalls eine Schutzbrille oder andere Schutzausrüstung mit. Nehmen Sie außerdem ausreichend Wasser und Verpflegung für die 			Veranstaltung mit.
+
+	<p>9. Bei Fahrradveranstaltungen gilt: Radfahren birgt Risiken für Sie und andere. Sie sollten Erfahrung im Radfahren auf trockenen und nassen Straßen haben. Nasse Straßen sind gefährlicher, da die 			Rutschgefahr höher und die Bremswirkung reduziert ist. Stellen Sie sicher, dass Sie sich sicher anpassen können. Kennen und befolgen Sie alle deutschen Verkehrsregeln. Achten Sie darauf, dass Ihr 		Fahrrad in gutem Zustand ist: Reifendruck korrekt, Bremsen funktionsfähig, Licht funktioniert.  Das Tragen eines Helms wird aus Sicherheitsgründen dringend empfohlen. Wir überprüfen dies jedoch 		nicht aktiv, daher liegt die Verantwortung bei jedem Teilnehmer selbst
+
+
+	<p>10. Behandeln Sie alle Teilnehmenden mit Respekt, unabhängig von Herkunft, Geschlecht, Nationalität, sexueller Orientierung oder anderen Merkmalen.
+
+	<p>11. Fotografieren Sie keine anderen Personen ohne deren Einverständnis. Veröffentlichen Sie keine Fotos von unseren Veranstaltungen online oder in sozialen Medien. Wir werden diese ebenfalls nicht 	veröffentlichen.
+
+	<p>12. Sagen Sie Ihre Teilnahme nicht kurzfristig ab, es sei denn, es liegt ein echter Notfall vor oder Sie sind krank.
+
+	<p>13. Versicherungen:
+	Die Teilnahme erfolgt auf eigene Gefahr. Jeder Teilnehmender ist für sich selbst verantwortlich und muss eine in Deutschland gültige Kranken- und Haftpflichtversicherung besitzen. Alle geltenden Gesetze 	sind zu beachten.
+
+
+	<br>
+	<br>
+</div>
+
+
+
+
+<br>
+<div id="Contact" class="tabcontent" style="display:none">
+	<h3 style="color:blue;">Kontakt:</h3>
+
+	<p>Wenn du Fragen hast, schreibe uns eine E-Mail. EVENT ANMELDUNG SIND NICHT MÖGLICH.
+        <p>Wir antworten schnell. Ort und Zeit teilen wir dir per E-Mail mit.
+
+	<p><b>E-Mail: outdoor.heidelberg@gmail.com</b>
+
+	<p>Deine E-Mail-Adresse wird nur zur Kontaktaufnahme verwendet und nicht an Dritte weitergegeben.
+	<br>
+</div>
+
+
+
+
+
+<br>
+
+	<h3 style="color:black;">Haftungsausschluss:</h3>
+	<p>Alle Informationen dienen nur der allgemeinen Information. Keine Haftung für externe Inhalte.
+	<p>Wir übernehmen keine Garantie für Aktualität oder Richtigkeit.
+</p>
+
+
+
+
+<p> <i><h3>Impressum:</h3>
+todo: address
+    <br>
+    E-Mail: todo</i>
+
+
+
+</body>
+
+</html>
